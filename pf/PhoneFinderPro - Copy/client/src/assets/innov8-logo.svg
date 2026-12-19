@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   fill="none"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="transparent"/>
+  <g transform="translate(26, 40)">
+    <path d="M230 15C204.667 31.6667 189.667 47.6667 180 63C170.333 78.3333 164.333 102.333 162 135C165.333 148.333 170.667 156.333 178 159C185.333 161.667 195.333 160.333 208 155C208 171.667 205.333 185 200 195C194.667 205 187 211.333 177 214C204.333 219.333 226.333 226.333 243 235C259.667 243.667 278.333 257.333 299 276C304.333 226 305 184.667 301 152C297 119.333 289.333 93 278 73C266.667 53 251 31.6667 230 15Z" fill="url(#paint0_linear_109_2)"/>
+    <path d="M148 204C121.333 225.333 100 245.333 84 264C68 282.667 55 301.667 45 321C35 340.333 25.6667 368.333 17 405C44.3333 376.333 73.6667 353.333 105 336C136.333 318.667 166.667 309 196 307C189.333 300.333 181.333 288.667 172 272C162.667 255.333 153.333 232.333 144 204H148Z" fill="url(#paint1_linear_109_2)"/>
+    <path d="M310 236C321.333 253.333 335.333 277.333 352 308C368.667 338.667 380.333 365.333 387 388C418.333 369.333 440.333 346.333 453 319C465.667 291.667 472.667 264.333 474 237C442 281 407 304.333 369 307C349 285 330.667 262.333 314 239L310 236Z" fill="url(#paint2_linear_109_2)"/>
+  </g>
+  <defs>
+    <linearGradient id="paint0_linear_109_2" x1="230.5" y1="15" x2="230.5" y2="276" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0104167" stop-color="#4B0082"/>
+      <stop offset="1" stop-color="#8033C1"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_109_2" x1="106.5" y1="204" x2="106.5" y2="405" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6A0DAD"/>
+      <stop offset="1" stop-color="#8033C1"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_109_2" x1="392" y1="236" x2="392" y2="388" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6A0DAD"/>
+      <stop offset="1" stop-color="#8033C1"/>
+    </linearGradient>
+  </defs>
+</svg>
